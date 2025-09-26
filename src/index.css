@@ -1,0 +1,63 @@
+.back{
+  background-image: url("E:\xampp\htdocs\E-com\frontend\src\assets\download.jpg");
+ background-size: cover;
+ background-position: center;
+ height: 80vh;
+ color: black;
+      
+}
+.product-card {
+            max-width: 260px;
+            margin: 0 auto;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+          }
+          .product-card img {
+            height: 160px;
+            object-fit: cover;
+            border-top-left-radius: 0.5rem;
+            border-top-right-radius: 0.5rem;
+            transition: transform 0.3s ease;
+          }
+          .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+          }
+          .product-card:hover img {
+            transform: scale(1.05);
+          }
+          /* Shop by Category Section */
+.shop-category {
+  background-color: #7cade2; /* Blue background */
+}
+
+.category-card {
+  transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-btn {
+  background-color: #ffc107; /* Bootstrap Yellow */
+  border: none;
+  color: #000; /* Black text for contrast */
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.category-btn:hover {
+  background-color: #e0a800; /* Darker yellow on hover */
+  color: #fff; /* White text on hover */
+}
+.customer-views {
+  background: #f8f9fa; /* light gray background */
+}
+
+.customer-views .card {
+  transition: transform 0.3s ease;
+}
+
+.customer-views .card:hover {
+  transform: translateY(-5px);
+}
